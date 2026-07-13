@@ -706,7 +706,7 @@
       {
         "filename": "skytraq_px1125r_kicad.kicad_sch",
         "name": "skytraq_px1125r_kicad",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "f8f1d4cf-0f7a-4055-9a9d-a328f34ee721"
       }
     ],
     "used_designators": "",
@@ -715,7 +715,7 @@
   "sheets": [
     [
       "f8f1d4cf-0f7a-4055-9a9d-a328f34ee721",
-      "Root"
+      "skytraq_px1125r_kicad"
     ]
   ],
   "text_variables": {},
